@@ -1,0 +1,69 @@
+
+Vous avez ajouter un nouveau client : koko 
+koko : retrait un montant de 500.00
+Vous avez ajouter un nouveau client : momo 
+Vous avez ajouter un nouveau client : lolo 
+lolo : retrait un montant de 400.00
+Vous avez ajouter un nouveau client : rahul 
+rahul : retrait un montant de 200.00
+Vous avez ajouter un nouveau client : AAAA 
+Vous avez ajouter un nouveau client : toto 
+lolo : retrait un montant de 70.00
+lolo : retrait un montant de 20.00
+lolo : retrait un montant de 10.00
+lolo : retrait un montant de 40.00
+roro : Dêpot un montant de 500.00
+roro : Dêpot un montant de 400.00
+Vous avez ajouter un nouveau client : popo 
+Vous avez ajouter un nouveau client : yoyo 
+Vous avez ajouter un nouveau client : rahul 
+Vous avez ajouter un nouveau client : rahul 
+Vous avez ajouter un nouveau client : koko 
+Vous avez ajouter un nouveau client : opop 
+Vous avez ajouter un nouveau client : momo 
+Vous avez ajouter un nouveau client : opop 
+Vous avez ajouter un nouveau client : uiui 
+Vous avez ajouter un nouveau client : jiji 
+Vous avez ajouter un nouveau client : dvfvf 
+Vous avez ajouter un nouveau client : UIUI 
+Vous avez ajouter un nouveau client : yoyo 
+Vous avez ajouter un nouveau client : klkl 
+Vous avez ajouter un nouveau client : jojo 
+Vous avez ajouter un nouveau client : uiui 
+Vous avez ajouter un nouveau client : ioio 
+Vous avez ajouter un nouveau client : yuyu 
+Vous avez ajouter un nouveau client : roro 
+Vous avez ajouter un nouveau client : toto 
+Vous avez ajouter un nouveau client : uiui 
+Vous avez ajouter un nouveau client : kokl 
+Vous avez ajouter un nouveau client : jiji 
+Vous avez ajouter un nouveau client : rahul 
+Vous avez ajouter un nouveau client : huhu 
+Vous avez ajouter un nouveau client : yuyu 
+Vous avez ajouter un nouveau client : jiji 
+Vous avez ajouter un nouveau client : huhu 
+Vous avez ajouter un nouveau client : uiui 
+Vous avez ajouter un nouveau client : koko 
+koko : Dêpot un montant de 100.00
+koko : retrait un montant de 200.00
+koko : Dêpot un montant de 10.00
+koko : retrait un montant de 150.00
+Vous avez ajouter un nouveau client : yoyo 
+yoyo : Dêpot un montant de 600.00
+Vous avez ajouter un nouveau client : lolo 
+aoao : Dêpot un montant de 400.00
+yoyo : Dêpot un montant de 800.00
+koko : Dêpot un montant de 90.00
+yoyo : Dêpot un montant de 80.00
+yoyo : Dêpot un montant de 500.00
+aoao : retrait un montant de 80.00
+lolo : Dêpot un montant de 900.00
+mpmp : retrait un montant de 250.00
+Vous avez ajouter un nouveau client : hjhj 
+hjhj : Dêpot un montant de 678.00
+hjhj : retrait un montant de 67.00
+Vous avez ajouter un nouveau client : Sachin 
+Sachin : Dêpot un montant de 500.00
+lolo : Dêpot un montant de 78.00
+Vous avez ajouter un nouveau client : dhar 
+dhar : 8retrait un montant de 50.00
